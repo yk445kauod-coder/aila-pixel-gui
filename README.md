@@ -1,7 +1,35 @@
-# aila-pixel-gui
+# AILA Pixel GUI
 
-A futuristic 16-bit pixel art GUI for A.I.L.A (AI Life Assistant). Features a retro game-style interface with a black background, golden orange accents, and white text. Includes an animated mascot (AILA) with multiple states, custom pixel art components, and a modular design system for easy expansion. Built with React, Type... · مبني باستخدام Manus
+A futuristic 16-bit pixel-art interface for **A.I.L.A.**, an AI life assistant.
 
----
+**Stack:** React, Vite, TypeScript, Tailwind CSS, Radix UI.
 
-Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
+## What is here
+
+- Black background, amber/gold accents and white text, drawn as pixel art
+- An animated mascot (AILA) with several states
+- A set of pixel-art UI primitives (buttons, panels, frames)
+- A design-system write-up in `design.md`, `design-system.md` and `FEATURES_SUMMARY.md`
+- `client/`, `server/` and `shared/` workspaces
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` builds for production, `npm run check` typechecks.
+
+## Status
+
+UI prototype. The interface and design system are complete; it is not connected to a
+production assistant backend.
+
+## Credits
+
+Initial scaffold generated with Manus.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
