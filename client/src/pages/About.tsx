@@ -27,9 +27,9 @@ export default function About() {
       <div
         className="relative h-32 md:h-40 overflow-hidden"
         style={{
-          backgroundImage: 'url(/manus-storage/header_about_v2_dec5bdbe.png)',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
+          backgroundImage:
+            'radial-gradient(circle at 20% 50%, rgba(245,165,36,0.22) 0%, rgba(11,11,11,0) 60%), linear-gradient(rgba(138,106,42,0.14) 1px, transparent 1px), linear-gradient(90deg, rgba(138,106,42,0.14) 1px, transparent 1px)',
+          backgroundSize: '100% 100%, 24px 24px, 24px 24px',
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/40 flex items-center px-4">

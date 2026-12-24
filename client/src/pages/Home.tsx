@@ -35,10 +35,9 @@ export default function Home() {
       <div
         className="flex-1 flex flex-col items-center justify-center relative overflow-hidden px-4"
         style={{
-          backgroundImage: 'url(/manus-storage/hero_matrix_moon_v2_621ca987.png)',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundAttachment: 'fixed',
+          backgroundImage:
+            'radial-gradient(circle at 50% 35%, rgba(245,165,36,0.18) 0%, rgba(11,11,11,0) 55%), linear-gradient(rgba(138,106,42,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(138,106,42,0.12) 1px, transparent 1px)',
+          backgroundSize: '100% 100%, 32px 32px, 32px 32px',
         }}
       >
         {/* Overlay for better text contrast */}
@@ -54,12 +53,12 @@ export default function Home() {
         >
           {/* Title Section with Image */}
           <div className="text-center space-y-4 animate-pixel-fade-in">
-            <img
-              src="/manus-storage/title_aila_correct_8321fb23.png"
-              alt="A.I.L.A - AI Life Assistant"
-              className="w-full max-w-2xl h-auto object-contain"
-              style={{ imageRendering: 'crisp-edges' }}
-            />
+            <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-[0.35em] text-primary drop-shadow-[0_0_18px_rgba(245,165,36,0.45)]">
+              A.I.L.A
+            </h1>
+            <p className="text-sm md:text-base uppercase tracking-[0.3em] text-accent">
+              AI Life Assistant
+            </p>
           </div>
 
           {/* Mascot */}

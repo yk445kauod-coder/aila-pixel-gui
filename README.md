@@ -17,20 +17,34 @@ A futuristic 16-bit pixel-art interface for **A.I.L.A.**, an AI life assistant.
 ## Run locally
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev        # http://localhost:3000
 ```
 
-`npm run build` builds for production, `npm run check` typechecks.
+`pnpm build` builds for production, `pnpm check` typechecks.
+
+## Pixel art
+
+Every mascot state and icon is a pixel-art SVG in `client/public/pixel/`, drawn
+by `scripts/generate-pixel-assets.mjs` (`pnpm assets`). Nothing is loaded from an
+external image host, so the interface looks the same offline.
+
+| File | What it is |
+|---|---|
+| `mascot-{idle,working,happy,asking,stopped}.svg` | 32x32 mascot states |
+| `icon-{home,chat,settings,user,power,check,close,search,star,heart}.svg` | 16x16 icons |
 
 ## Status
 
-UI prototype. The interface and design system are complete; it is not connected to a
-production assistant backend.
+UI prototype. The interface and the design system are complete and the app builds;
+it is not connected to a production assistant backend, and the `server/` entry only
+serves the built client.
 
 ## Credits
 
-Initial scaffold generated with Manus.
+The initial scaffold was generated with Manus. Its hosted image store, debug
+collector and runtime plugin were removed: the assets are now drawn in this
+repository by `scripts/generate-pixel-assets.mjs`.
 
 ## License
 

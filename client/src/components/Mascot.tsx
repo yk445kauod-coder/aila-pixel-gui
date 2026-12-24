@@ -44,11 +44,11 @@ export const Mascot: React.FC<MascotProps> = ({
   };
 
   const imageMap: Record<MascotState, string> = {
-    idle: '/manus-storage/aila_idle_v2_75f1f6c3.png',
-    working: '/manus-storage/aila_working_v2_a708f126.png',
-    happy: '/manus-storage/aila_happy_v2_fa12675e.png',
-    asking: '/manus-storage/aila_asking_v2_3e7857ee.png',
-    stopped: '/manus-storage/aila_stopped_v2_6eab4879.png',
+    idle: '/pixel/mascot-idle.svg',
+    working: '/pixel/mascot-working.svg',
+    happy: '/pixel/mascot-happy.svg',
+    asking: '/pixel/mascot-asking.svg',
+    stopped: '/pixel/mascot-stopped.svg',
   };
 
   const animationMap: Record<MascotState, string> = {
