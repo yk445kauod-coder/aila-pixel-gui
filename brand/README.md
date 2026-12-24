@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Lettermark `AI`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
+Bespoke construction, drawn for this project only: A pixel grid with one cell lifted: an editor, not a face.
 
 ## Rules
 
