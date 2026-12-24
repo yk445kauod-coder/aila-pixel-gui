@@ -31,16 +31,16 @@ interface PixelIconProps {
  */
 
 const iconMap: Record<IconName, string> = {
-  home: '/manus-storage/icon_home_v2_0b00e60f.png',
-  chat: '/manus-storage/icon_chat_v2_b5c671fd.png',
-  settings: '/manus-storage/icon_settings_v2_f6867abc.png',
-  user: '/manus-storage/icon_user_v2_39bba488.png',
-  power: '/manus-storage/icon_power_v2_4d2122bf.png',
-  check: '/manus-storage/icon_check_v2_89bfeabc.png',
-  close: '/manus-storage/icon_close_v2_897c9af4.png',
-  search: '/manus-storage/icon_search_v2_7c6a0c0a.png',
-  star: '/manus-storage/icon_star_v2_d0bb01a9.png',
-  heart: '/manus-storage/icon_heart_v2_8fdb0a29.png',
+  home: '/pixel/icon-home.svg',
+  chat: '/pixel/icon-chat.svg',
+  settings: '/pixel/icon-settings.svg',
+  user: '/pixel/icon-user.svg',
+  power: '/pixel/icon-power.svg',
+  check: '/pixel/icon-check.svg',
+  close: '/pixel/icon-close.svg',
+  search: '/pixel/icon-search.svg',
+  star: '/pixel/icon-star.svg',
+  heart: '/pixel/icon-heart.svg',
 };
 
 const sizeMap: Record<IconSize, string> = {
