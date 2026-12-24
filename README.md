@@ -1,5 +1,7 @@
 # AILA Pixel GUI
 
+<p align="center"><img src="brand/banner.svg" alt="A.I.L.A. - a 16-bit face for an AI assistant" width="100%"></p>
+
 A futuristic 16-bit pixel-art interface for **A.I.L.A.**, an AI life assistant.
 
 **Stack:** React, Vite, TypeScript, Tailwind CSS, Radix UI.
